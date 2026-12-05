@@ -1,0 +1,29 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+
+# Frontend
+**/node_modules/
+**/dist/
+**/build/
+
+# Backend
+**/target/
+*.class
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.lock.db
+
+# Logs
+*.log
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

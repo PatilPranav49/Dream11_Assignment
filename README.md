@@ -90,7 +90,7 @@ The application uses these configuration properties:
 ```properties
 matchmitra.cricket.key=YOUR_CRICKET_API_KEY
 matchmitra.gemini.key=YOUR_GEMINI_API_KEY
-matchmitra.gemini.model=gemini-2.5-flash
+matchmitra.gemini.model=gemini-3.8-flash
 ```
 
 Configure the database connection according to your local database setup.

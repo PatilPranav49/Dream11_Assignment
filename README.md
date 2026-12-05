@@ -136,7 +136,13 @@ Open the local URL displayed in the terminal.
 - API keys should be kept private and must not be committed to the repository.
 - Match information and scorecard availability depend on the external cricket data provider and its API limits.
 - AI-generated responses depend on the match information available to the backend and the configured AI service.
+## Live UI Demo
 
+To explore the MatchMitra user interface, visit:
+
+**[MatchMitra – UI Demo](https://dream11-assignment-rho.vercel.app/)**
+
+Click the link to view the hosted application interface.
 ## Author
 
 **Pranav Patil**
